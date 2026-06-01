@@ -16,7 +16,7 @@ Esta sección contiene toda la documentación de testing manual realizada sobre 
 
 Documento que describe la estrategia de testing, alcance, objetivos, ambiente de pruebas y resumen de ejecución.
 
-### 2. Historias de Usuario y Escenarios BDD
+### 2. Epicas, Historias de Usuario y Escenarios BDD
 
 Requerimientos funcionales organizados por épicas, incluyendo criterios de aceptación en formato BDD.
 
