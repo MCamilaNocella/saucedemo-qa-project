@@ -94,7 +94,7 @@ El sistema ordena correctamente los productos de mayor a menor precio.
 
 ### Resultado obtenido
 
-El sistema no aplica correctamente el filtro seleccionado.
+El dropdown se despliega correctamente, pero al seleccionar la opción "Price (high to low)" el filtro no es aplicado y los productos permanecen sin cambios.
 
 ### Estado
 

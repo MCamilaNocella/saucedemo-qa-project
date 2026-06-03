@@ -45,7 +45,7 @@ Alta
 
 ### Evidencia
 
-Adjunta en carpeta `/evidences`.
+![Las imágenes no coinciden con los productos mostrados](05-evidences/assets/bug001-evidence.png)
 
 ### Trazabilidad
 
@@ -55,11 +55,11 @@ Adjunta en carpeta `/evidences`.
 
 ---
 
-# BUG002: [Filtros][Funcional] El filtro “Price (high to low)” no ordena correctamente los productos
+# BUG002: [Filtros][Funcional] Opciones de filtrado no seleccionables
 
 ## Descripción
 
-Al seleccionar el filtro de ordenamiento “Price (high to low)”, los productos no se muestran ordenados de mayor a menor precio.
+El dropdown de filtros se despliega correctamente, pero las opciones de ordenamiento no pueden ser seleccionadas al hacer click.
 
 ---
 
@@ -80,20 +80,19 @@ Al seleccionar el filtro de ordenamiento “Price (high to low)”, los producto
 ## Pasos para reproducir
 
 1. Hacer clic en el icono de filtros.
-2. Seleccionar la opción “Price (high to low)”.
-3. Observar el orden de los productos visualizados.
+2. Intentar seleccionar una opción de ordenamiento.
 
 ---
 
 ## Resultado actual
 
-El sistema no aplica correctamente el filtro seleccionado y los productos no se muestran ordenados de mayor a menor precio.
+Las opciones del dropdown se visualizan correctamente, pero no responden al hacer click y no se aplica ningún filtro.
 
 ---
 
 ## Resultado esperado
 
-El sistema debe ordenar correctamente los productos desde el precio más alto al más bajo.
+El sistema debería permitir seleccionar cualquiera de las opciones disponibles y aplicar el ordenamiento correspondiente.
 
 ---
 
@@ -119,7 +118,7 @@ Media
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![Opciones de filtrado no seleccionables](05-evidences/assets/bug002-evidence.mp4)
 
 ---
 
@@ -192,7 +191,7 @@ Baja
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![La flecha de despliegue aparenta ser interactiva](05-evidences/assets/bug003-evidence.mp4)
 
 ---
 
@@ -265,7 +264,7 @@ Media
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![No se muestra el mensaje de carrito vacio en la screen del carrito](05-evidences/assets/bug004-evidence.png)
 
 ---
 
@@ -341,7 +340,7 @@ Media
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![El boton "Remove" no funciona desde la pagina de productos](05-evidences/assets/bug005-evidence.mp4)
 
 ---
 
@@ -418,7 +417,7 @@ Media
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![monto total en screen checkout con cantidad de decimales incorrecta](05-evidences/assets/bug006-evidence.png)
 
 ---
 
@@ -429,7 +428,7 @@ Adjunta en carpeta `/evidences`.
 
 ---
 
-# BUG007: [Checkout][Funcional] El botón “Finish” no finaliza correctamente la compra
+# BUG007: [Checkout][Funcional] El botón “Finish” no realiza ninguna acción
 
 ## Descripción
 
@@ -493,7 +492,7 @@ Alta
 
 ## Evidencia
 
-Adjunta en carpeta `/evidences`.
+![El boton "Finish no realiza ninguna acción"](05-evidences/assets/bug007-evidence.mp4)
 
 ---
 
