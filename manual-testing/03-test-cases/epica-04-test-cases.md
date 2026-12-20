@@ -265,7 +265,7 @@ El sistema permite cancelar la compra y redirige al usuario a la página de prod
 
 Passed
 
-## TC023 – Persistencia de productos en el carrito tras cancelar compra
+## TC024 – Persistencia de productos en el carrito tras cancelar compra
 
 ### Precondiciones
 

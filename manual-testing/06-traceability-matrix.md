@@ -13,7 +13,7 @@
 | EPICA004 – Finalización de compra | HU009 – Completar información de compra | TC017, TC018 | - |
 | EPICA004 – Finalización de compra | HU010 – Visualizar resumen de compra | TC019 | BUG06 |
 | EPICA004 – Finalización de compra | HU011 – Confirmar compra | TC020, TC021 | BUG07 |
-| EPICA004 – Finalización de compra | HU012 – Cancelar compra | TC022, TC023 | - |
+| EPICA004 – Finalización de compra | HU012 – Cancelar compra | TC022, TC024 | - |
 
 
 # Trazabilidad de Bugs
